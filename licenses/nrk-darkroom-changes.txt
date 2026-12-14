@@ -1,0 +1,11 @@
+NRK darkroom tables and original-generation film LUTs
+
+Derived from spektrafilm by Andrea Volpato.
+Source https://github.com/andreavolpato/spektrafilm/tree/3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Profile and derived LUT licence CC BY-SA 4.0.
+See spektrafilm-lut.txt for the upstream licence and attribution.
+
+NRK generated sRGB film/print and direct-scan LUTs, then baked separate film,
+projection, paper, and exposure tables for interactive darkroom controls.
+NRK added film-exposure calibration and packed exposure tables for mobile use.
+The accompanying JSON indices identify the film and paper combinations.

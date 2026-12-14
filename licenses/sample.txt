@@ -1,0 +1,1 @@
+NRK synthetic gradient test image. Generated entirely from coordinate formulas; contains no photographs. Dedicated to CC0-1.0.

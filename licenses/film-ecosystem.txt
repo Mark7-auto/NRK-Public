@@ -1,0 +1,34 @@
+NRK 扩展胶卷 · Film Ecosystem
+CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
+
+spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Profile/LUT licence text in spektrafilm-lut.txt.
+
+Negs by Noah Haasis and contributors, v0.21.0 (74d3d19)
+https://github.com/noahhaasis/negs/tree/v0.21.0/data
+Negs stock data, its paper and print pairs, and its ports of the Fotufilm data.
+The upstream adaptations and measurement-data credits are in negs-film-changelog.txt.
+
+Fotufilm by MUAStudio Inc.
+https://fotufilm.com/
+https://github.com/DhaliwalX/fotufilm-engine/tree/96623ba0831a52dbddcda35727a206d4123a8b5f
+Adapted for Negs by Noah Haasis. Copyright and licence in fotufilm-lut.txt.
+
+NRK changes
+The Negs v0.21.0 web exporter was used offline to sample fixed sRGB-to-sRGB
+stock and print combinations into 25^3 colour and 17^3 monochrome LUTs.
+No spatial effects, RAW development or per-photo controls are baked.
+LUT derivatives are available under CC BY-SA 4.0.
+Film and paper names identify the materials simulated by the source profiles.
+
+Exporter WASM SHA-256
+7a87a8fc51b308df0ce03bc1d694587c601c6588eff0ef2cb5f953bbdb15436f
+
+Black-and-white preparation credits
+https://github.com/noahhaasis/negs/tree/v0.21.0/data/profile-sources/bw-expansion
+Kodak Tri-X 400 D-76 8 min and ILFORD MGRC Deluxe Grade 2
+New extraction, preparation and profiles by spektrafilm-rs contributors
+(Codex-assisted), 2026, CC BY-SA 4.0. Schema and pipeline by Andrea Volpato
+and contributors. Eastman Kodak and HARMAN retain rights to manufacturer
+graphs and documents. NRK distributes sampled LUTs only.
