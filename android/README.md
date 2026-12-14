@@ -1,6 +1,6 @@
 # Android 下载与升级
 
-NRK Android 首个公开版为 **2.2.0（110）**，适用于 **Android 7.0 及以上的 ARM64 设备**。发布后可在本仓库的 Releases 页面获取。安装包名为 `icu.nrkraw.app`。
+NRK Android 首个公开版为 **2.2.0（110）**，适用于 **Android 7.0 及以上的 ARM64 设备**。安装包见 [v2.2.0 正式发行页](https://github.com/Mark7-auto/NRK-Public/releases/tag/v2.2.0)。安装包名为 `icu.nrkraw.app`。
 
 1. 在 2.2.0（110）的 Release 下载 `NRK-2.2.0-110-arm64.apk` 和 `SHA256SUMS`。
 2. 安装前核对下表。Windows 可用 `Get-FileHash -Algorithm SHA256 .\NRK-2.2.0-110-arm64.apk` 核对文件。装有 Android SDK Build Tools 时，可用 `apksigner verify --print-certs NRK-2.2.0-110-arm64.apk` 核对签名证书。
@@ -13,3 +13,5 @@ NRK Android 首个公开版为 **2.2.0（110）**，适用于 **Android 7.0 及�
 | 签名证书 SHA-256 | `261a8c15bd221065aa8a4ed08527ea1ea570a9f4e00416b5a7a92ab6e545a080` |
 
 通过同一 Release 可获取 LibRaw 源码与重链接套件、胶片数据授权包和第三方声明。参阅[使用指南](../GUIDE.md)和[第三方说明](../NOTICES.md)。
+
+[查看 Android 兼容性说明](COMPATIBILITY.md)，包括设备要求、真机验收范围和照片格式。
