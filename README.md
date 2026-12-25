@@ -9,7 +9,9 @@
 
 [打开网页版](https://nrkraw.icu) · [Android 下载说明](android/README.md) · [使用指南](GUIDE.md) · [更新记录](CHANGELOG.md) · [第三方说明](NOTICES.md)
 
-**Android 2.2.0（110）面向 Android 7.0 及以上的 ARM64 设备。发布后可从本仓库的 Releases 页面下载。**
+**[下载 Android 2.3.0（112）](https://github.com/Mark7-auto/NRK-Public/releases/tag/v2.3.0)** · Android 7.0 及以上的 ARM64 设备 · [兼容性说明](android/COMPATIBILITY.md)
+
+在「风格」里挑选胶片，在「工具 → 镜头」调整质感、清晰范围和焦外过渡。
 
 | 石墨黑 | 冷银白 |
 | --- | --- |
